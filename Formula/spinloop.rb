@@ -5,13 +5,13 @@
 class Spinloop < Formula
   desc "Configure opencode provider catalogues"
   homepage "https://github.com/spinloop-ai/spinloop"
-  version "1.65.0"
+  version "1.66.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/spinloop-ai/spinloop/releases/download/v1.65.0/spinloop_darwin_amd64.tar.gz"
-      sha256 "fbce1b3a399419e8c3932b5d2382233567beb9314a3c1f45f56c6732d54881dd"
+      url "https://github.com/spinloop-ai/spinloop/releases/download/v1.66.0/spinloop_darwin_amd64.tar.gz"
+      sha256 "9e48165d7937d1f5aa925df53936d578fc2202e84bb44edb25a5b376603cbd6d"
 
       define_method(:install) do
         bin.install "spinloop"
@@ -19,8 +19,8 @@ class Spinloop < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/spinloop-ai/spinloop/releases/download/v1.65.0/spinloop_darwin_arm64.tar.gz"
-      sha256 "c4f6216679fb1558785c8fcb602281d3a829f9906189794de9b94a653fcec2fd"
+      url "https://github.com/spinloop-ai/spinloop/releases/download/v1.66.0/spinloop_darwin_arm64.tar.gz"
+      sha256 "3e53ee1a391837f92fea9a03f421fab6f3325c9c7881bcc4bb3d4f30026c5680"
 
       define_method(:install) do
         bin.install "spinloop"
@@ -31,16 +31,16 @@ class Spinloop < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/spinloop-ai/spinloop/releases/download/v1.65.0/spinloop_linux_amd64.tar.gz"
-      sha256 "3eb0aada883a6f23afce46a3d3da1d0a85e894bcb99e1de29b602f8eff1c5df0"
+      url "https://github.com/spinloop-ai/spinloop/releases/download/v1.66.0/spinloop_linux_amd64.tar.gz"
+      sha256 "008a715b5e17d12fb276b00f13f5561f17b8c2cf8bb9be8f9dc17231df654ceb"
       define_method(:install) do
         bin.install "spinloop"
         generate_completions_from_executable(bin/"spinloop", "completion", shells: [:bash, :zsh])
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/spinloop-ai/spinloop/releases/download/v1.65.0/spinloop_linux_arm64.tar.gz"
-      sha256 "9911033ad85b161e09e153dce91c536ce307e7414c5c46ae531c115fe3f828d3"
+      url "https://github.com/spinloop-ai/spinloop/releases/download/v1.66.0/spinloop_linux_arm64.tar.gz"
+      sha256 "539d1e1b7d77c1901eaa5d97e56c7367e6f5296da157c6bc8c9ebf8cb1948b30"
       define_method(:install) do
         bin.install "spinloop"
         generate_completions_from_executable(bin/"spinloop", "completion", shells: [:bash, :zsh])
